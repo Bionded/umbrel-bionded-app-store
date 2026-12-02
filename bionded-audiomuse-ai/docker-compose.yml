@@ -28,7 +28,7 @@ services:
     restart: on-failure
 
   flask:
-    image: ghcr.io/neptunehub/audiomuse-ai:3.7.4@sha256:8e5b137194b8657bf6756877e9568e0c43db8489cc89d40691afd8b2e00b7ce3
+    image: ghcr.io/neptunehub/audiomuse-ai:3.7.7@sha256:0b46a778c25e7eab0d7362cea521fbbba846b0580f8e055d1b66360e5bb0e746
     environment:
       SERVICE_TYPE: flask
       TZ: Etc/UTC
@@ -47,7 +47,7 @@ services:
     restart: on-failure
 
   worker:
-    image: ghcr.io/neptunehub/audiomuse-ai:3.7.4@sha256:8e5b137194b8657bf6756877e9568e0c43db8489cc89d40691afd8b2e00b7ce3
+    image: ghcr.io/neptunehub/audiomuse-ai:3.7.7@sha256:0b46a778c25e7eab0d7362cea521fbbba846b0580f8e055d1b66360e5bb0e746
     environment:
       SERVICE_TYPE: worker
       TZ: Etc/UTC
