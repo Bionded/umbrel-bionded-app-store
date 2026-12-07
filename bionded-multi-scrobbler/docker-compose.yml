@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/listenbrainz*,/api/lastfm*,/2.0*,/1/*"
 
   server:
-    image: foxxmd/multi-scrobbler:0.21.4@sha256:24a3047e6e34788e64bee652ee3a44dd17b13a2786c13e0a9cede96f54b3ac6d
+    image: foxxmd/multi-scrobbler:0.21.6@sha256:9da35f8806a737ff9027c8aaf04c43f166c83ac93ce3fd62a9be44ab7c705dd5
     environment:
       - PUID=1000
       - PGID=1000

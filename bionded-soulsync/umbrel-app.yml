@@ -5,7 +5,7 @@ storage:
 category: media
 name: SoulSync
 tagline: Mirror your Spotify, Tidal and Deezer playlists into your own library
-version: "3.7.1"
+version: "3.7.2"
 port: 8018
 description: >-
   SoulSync keeps your streaming playlists in sync with your own music library.
@@ -91,16 +91,16 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 3.7.1.
+  Update to 3.7.2.
 
 
   Highlights:
-    - live tv, hardware transcoding, ai subtitles, sonic analysis, a social layer and the biggest player + app pass yet. soulsync now tunes live tv from hdhomerun…
-    - hdhomerun, m3u/iptv and xmltv. discover hdhomerun tuners on your network (or add by ip), connect m3u playlists and xmltv epg guides, and manage channel…
-    - shared hls relay and timeshift. one tuner stream is shared across everyone watching the same channel (enforcing your tuner count), with a rolling timeshift…
-    - dvr rules. schedule recordings by title or channel with new-only filtering, before/after padding, keep limits and scheduled epg refresh, landing straight in…
+    - ratings and reviews, music news, charts and concerts near you, resume or start over, remote access behind cgnat, one-file backups and a lot of fixes.…
+    - light, dim, dark and oled. every page and the player have a native light theme now, plus a softer dim and a true black oled. each profile picks its own,…
+    - sixteen themes. beyond those four: nord, catppuccin, forest, high contrast, warm paper, brutalist, aero, retro 90s, synthwave, terminal, amber and game boy,…
+    - smart background work. a governor runs the heavy jobs (song analysis, loudness, intros and credits, preview thumbnails) when the server is quiet and steps…
 
 
-  Full release notes: https://github.com/Nezreka/SoulSync/releases/tag/3.7.1
+  Full release notes: https://github.com/Nezreka/SoulSync/releases/tag/3.7.2
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

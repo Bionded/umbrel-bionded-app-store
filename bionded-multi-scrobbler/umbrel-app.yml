@@ -5,7 +5,7 @@ storage:
 category: media
 name: Multi-Scrobbler
 tagline: Collect plays from every player and scrobble them everywhere
-version: "0.21.4"
+version: "0.21.6"
 port: 9078
 description: >-
   Multi-Scrobbler watches what you play on Navidrome and other Subsonic servers,
@@ -374,18 +374,13 @@ environment:
       - server
     note: "Tuneshine client: IP or http(s)://hostname of the Tuneshine device."
 releaseNotes: >-
-  Update to 0.21.4.
+  Update to 0.21.6.
 
 
   Highlights:
-    - In preparation for the December 1st Last.fm Free Key restrictions, Multi-Scrobbler can now automatically detect if you have a free/pro key and disable…
-    - MS will continue to support Last.fm for both free/pro users. If you are a pro user, nothing changes for you.
-    - For free key users this is the feature availability matrix starting December 1st:
-    - The Client is what is used to scrobble to Last.fm.
-    - A warning will be shown in the dashboard when you are using a free key.
-    - The Source is what is used to track your scrobble from Last.fm (to mirror elsewhere).
+    - *(listenbrainz)*: Don't send both duration and duration_ms in the same payload thanks @aksbhaskar
 
 
-  Full release notes: https://github.com/FoxxMD/multi-scrobbler/releases/tag/0.21.4
+  Full release notes: https://github.com/FoxxMD/multi-scrobbler/releases/tag/0.21.6
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

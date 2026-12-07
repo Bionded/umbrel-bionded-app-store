@@ -5,7 +5,7 @@ storage:
 category: media
 name: Aurral
 tagline: Music discovery and requests that feed Lidarr and slskd
-version: "3.2.0"
+version: "3.3.0"
 port: 3041
 description: >-
   Aurral is a self-hosted music discovery app. It recommends artists and albums
@@ -76,16 +76,16 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 3.2.0.
+  Update to 3.3.0.
 
 
   Highlights:
-    - 3.2.0 launches Aurral Connect in beta, so you can reach your home Aurral from anywhere with your own name.aurral.dev address, music.aurral.org, or a…
-    - Aurral is not going paid. Aurral Connect is in beta right now, and it does not paywall any feature of Aurral. Everything Connect does, you can already do…
-    - Aurral Connect is now in beta. It gives your server remote access through your own name.aurral.dev address, at music.aurral.org, or in Subsonic apps. Open…
-    - New downloads save LRCLIB lyrics as .lrc files beside each track when the file doesn't already have lyrics, so Plex, Plexamp, Jellyfin, and Navidrome pick…
+    - 3.3.0 is a big release. It introduces Aurral Desktop for macOS, Windows, and Linux, lets mutual aurral.org friends share and browse each other's Libraries,…
+    - Aurral Desktop is now available for Apple silicon Macs, Windows, and Linux as AppImage and .deb builds. You can run a self-contained Aurral server right on…
+    - Mutual aurral.org friends can now share and browse each other's Libraries as read-only sources. Open Settings > Library to send an invite or accept one from…
+    - You can now onboard or sign in to your server with an aurral.org account using Google, GitHub, Discord, or email magic links. Every account stays local…
 
 
-  Full release notes: https://github.com/lklynet/aurral/releases/tag/v3.2.0
+  Full release notes: https://github.com/lklynet/aurral/releases/tag/v3.3.0
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store
