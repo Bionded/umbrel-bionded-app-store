@@ -5,7 +5,7 @@ storage:
 category: media
 name: Multi-Scrobbler
 tagline: Collect plays from every player and scrobble them everywhere
-version: "0.21.6"
+version: "0.21.7"
 port: 9078
 description: >-
   Multi-Scrobbler watches what you play on Navidrome and other Subsonic servers,
@@ -374,13 +374,18 @@ environment:
       - server
     note: "Tuneshine client: IP or http(s)://hostname of the Tuneshine device."
 releaseNotes: >-
-  Update to 0.21.6.
+  Update to 0.21.7.
 
 
   Highlights:
-    - *(listenbrainz)*: Don't send both duration and duration_ms in the same payload thanks @aksbhaskar
+    - Scrobble importing now supports Koito and Listenbrainz through existing Source/Client APIs as well as their official export files. :tada:
+    - The import docs have also been cleaned up and better organized to simplify the onboarding steps.
+    - *(tealfm)* Use play date to generate rkey
+    - *(chromecast)* Compare bad-data applications against the player being pruned thanks @ofri-peretz
+    - *(listenbrainz)* Throw proper error when LZ response is 200 but payload is missing
+    - *(No Category)* Preserve brainz music_service_name when submitting listens thanks @fullnamehere
 
 
-  Full release notes: https://github.com/FoxxMD/multi-scrobbler/releases/tag/0.21.6
+  Full release notes: https://github.com/FoxxMD/multi-scrobbler/releases/tag/0.21.7
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

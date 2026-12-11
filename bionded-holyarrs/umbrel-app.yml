@@ -5,7 +5,7 @@ storage:
 category: media
 name: HolyArrs
 tagline: One app for your shows, movies and music instead of six *arr apps
-version: "1.3.28"
+version: "1.3.32"
 port: 6262
 description: >-
   HolyArrs does the job of Sonarr, Radarr, Lidarr, Prowlarr, Bazarr and Seerr in
@@ -105,18 +105,18 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 1.3.28.
+  Update to 1.3.32.
 
 
   Highlights:
-    - Silo can be added as a media server, as a preview. [@grtn91]
-    - Sign in with Silo, and link people to their Silo accounts. [@grtn91]
-    - Silo watched titles, owned libraries and an Open in Silo button. [@grtn91]
-    - Silo leaves out plays by deleted accounts when it marks titles watched. [jparker80]
-    - Import lets you pick which seasons of a show stay up to date. [@aritmp]
-    - Import can keep upgrading the episodes you have and add new ones. [@aritmp]
+    - The desktop selection bar has a Tags menu: add, remove, replace. [@hateitwtf]
+    - Rename files also renames movie folders to your folder pattern. [kenzie.zero, @Jaylouisw]
+    - Albums of a removed artist no longer count as missing.
+    - A copy whose file is gone can be removed. [MJ-83]
+    - Connecting Prowlarr no longer adds the same site twice. [@VladyslavKochetkov]
+    - Import skips a Library folder it can't open instead of stopping. [@VladyslavKochetkov, @Jaylouisw]
 
 
-  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.3.28
+  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.3.32
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store
