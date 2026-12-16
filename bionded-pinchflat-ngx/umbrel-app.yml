@@ -5,7 +5,7 @@ storage:
 category: media
 name: Pinchflat-NGX
 tagline: YouTube media manager that downloads channels and playlists automatically
-version: "2026.11.3"
+version: "2026.12.0"
 port: 8946
 description: >-
   Pinchflat-NGX is an enhanced fork of Pinchflat, a self-hosted YouTube media
@@ -66,17 +66,16 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 2026.11.3.
+  Update to 2026.12.0.
 
 
   Highlights:
-    - > [!IMPORTANT]
-    - > If any of your friends are still using the original Pinchflat, please let them know that its dependencies are affected by multiple CVEs. It was last…
-    - I was planning to keep this iteration small, but when you inherit a project with 200 open issues there is no time to rest. We are getting there, one step at…
-    - This release refreshes Sources, library views, and global search, overhauls long settings forms with section navigation and setting search, and expands…
-    - The Sources page has been completely overhauled. Special thanks to @Asinin3 for the suggestions behind it and for the PRs that made it possible,,. If you…
+    - It's been another busy few weeks working on Pinchflat-ngx, and I’m glad to get this update out before Christmas. If you’ve got some time over the holidays,…
+    - As always, thanks for taking the time to open issues, share ideas, and test the dev builds. Your reports help me see where things get awkward in real…
+    - Moving a folder used to leave Pinchflat-ngx pointing at files that weren’t there anymore. Relink Moved Files lets you point it at the copies you already…
+    - Thanks to @Asinin3 for building the description filters and improving the source pages, and for going back through indexing, playlists, and channel renames…
 
 
-  Full release notes: https://github.com/TheBadFella/Pinchflat-NGX/releases/tag/2026.11.3
+  Full release notes: https://github.com/TheBadFella/Pinchflat-NGX/releases/tag/2026.12.0
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

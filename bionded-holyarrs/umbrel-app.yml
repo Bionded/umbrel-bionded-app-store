@@ -5,7 +5,7 @@ storage:
 category: media
 name: HolyArrs
 tagline: One app for your shows, movies and music instead of six *arr apps
-version: "1.3.32"
+version: "1.4.2"
 port: 6262
 description: >-
   HolyArrs does the job of Sonarr, Radarr, Lidarr, Prowlarr, Bazarr and Seerr in
@@ -105,18 +105,18 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 1.3.32.
+  Update to 1.4.2.
 
 
   Highlights:
-    - The desktop selection bar has a Tags menu: add, remove, replace. [@hateitwtf]
-    - Rename files also renames movie folders to your folder pattern. [kenzie.zero, @Jaylouisw]
-    - Albums of a removed artist no longer count as missing.
-    - A copy whose file is gone can be removed. [MJ-83]
-    - Connecting Prowlarr no longer adds the same site twice. [@VladyslavKochetkov]
-    - Import skips a Library folder it can't open instead of stopping. [@VladyslavKochetkov, @Jaylouisw]
+    - TorrentDay is built in, and signs in with your browser cookie. [@lightningdocfd]
+    - Playback counts per Library for Plex, Jellyfin and Emby. [@spupuz]
+    - Plugins can use your graphics card, once you approve it. [@roormonger]
+    - Shows list their episodes and how many are in the Library. [@thommonz]
+    - Personal view: request status on Home, watch history in picks. [@NotCavnfox]
+    - Plugins can work on a download before it is imported. [@roormonger]
 
 
-  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.3.32
+  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.4.2
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

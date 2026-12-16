@@ -35,7 +35,7 @@ services:
     restart: on-failure
 
   server:
-    image: ghcr.io/bionded/syncmusic:v0.2.5@sha256:5d306fa1ac0598f43bdb21449c5f6265d055693ae8bbfa3ae59de8301716cd8a
+    image: ghcr.io/bionded/syncmusic:v0.2.6@sha256:74f76d303909010dee27f88c235f887c548795a388f7bfcbf1a9e308596dadfe
     # EXPERIMENTAL: to mount, format and write USB players the container needs
     # every host device, the udev database and the host network (hot-plug).
     # Privileged = root on the host; SyncMusic's own safety checks still apply.

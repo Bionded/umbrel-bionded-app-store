@@ -5,7 +5,7 @@ storage:
 category: media
 name: SoulSync
 tagline: Mirror your Spotify, Tidal and Deezer playlists into your own library
-version: "3.7.2"
+version: "3.7.3"
 port: 8018
 description: >-
   SoulSync keeps your streaming playlists in sync with your own music library.
@@ -91,16 +91,16 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 3.7.2.
+  Update to 3.7.3.
 
 
   Highlights:
-    - ratings and reviews, music news, charts and concerts near you, resume or start over, remote access behind cgnat, one-file backups and a lot of fixes.…
-    - light, dim, dark and oled. every page and the player have a native light theme now, plus a softer dim and a true black oled. each profile picks its own,…
-    - sixteen themes. beyond those four: nord, catppuccin, forest, high contrast, warm paper, brutalist, aero, retro 90s, synthwave, terminal, amber and game boy,…
-    - smart background work. a governor runs the heavy jobs (song analysis, loudness, intros and credits, preview thumbnails) when the server is quiet and steps…
+    - tagging v2, karaoke lyrics, automix, paste a music link, a 10-band eq, a new year in listening, leaving soon and a big pile of fixes. your files now carry…
+    - every picard field, in every container. catalog number, barcode, release country, media, status and type, disc subtitle, original date and year, script,…
+    - lyrics in the file, properly. plain lyrics, synced lyrics (sylt on mp3, syncedlyrics on vorbis) and word-by-word lrc kept in a .lrc beside the file, written…
+    - the best cover, never an upscale. qobuz and tidal join the cover sources, a cover blown up from a small one is caught (minimal covers are safe), the…
 
 
-  Full release notes: https://github.com/Nezreka/SoulSync/releases/tag/3.7.2
+  Full release notes: https://github.com/Nezreka/SoulSync/releases/tag/3.7.3
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

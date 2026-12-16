@@ -5,7 +5,7 @@ storage:
 category: media
 name: AudioMuse-AI
 tagline: Sonic analysis and smart playlists for your Navidrome library
-version: "3.8.0"
+version: "3.8.2"
 port: 8044
 description: >-
   AudioMuse-AI listens to your music. It analyses every track's sound (tempo,
@@ -88,18 +88,15 @@ path: ""
 defaultUsername: ""
 deterministicPassword: true
 releaseNotes: >-
-  Update to 3.8.0.
+  Update to 3.8.2.
 
 
   Highlights:
-    - Release Date: December 3rd, 2026
-    - AudioMuse-AI v3.8.0 introduces an improved Smart Fade. After several releases of fine-tuning, it’s ready for everyday listening. Hear fewer plain crossfades…
-    - Smart Fade Advanced brings CASM, a new beat-tracking technique, to your homelab. It helps follow the rhythm as a song speeds up or slows down and find where…
-    - For close calls, an optional LLM helps pick the right transition. When two or more mixes score closely, Smart Fade Advanced can ask your configured LLM to…
-    - Now let’s see how Smart Fade works:
-    - +-------------------+     +------------------------+     +-------------------------+
+    - Release Date: December 12th, 2026
+    - AudioMuse-AI v3.8.2 is a maintenance update to improve the use and release of RAM of smart fade functionality when it is in idle. It also improve the…
+    - Smart fade transitions in an on-demand helper process
 
 
-  Full release notes: https://github.com/NeptuneHub/AudioMuse-AI/releases/tag/v3.8.0
+  Full release notes: https://github.com/NeptuneHub/AudioMuse-AI/releases/tag/v3.8.2
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store
