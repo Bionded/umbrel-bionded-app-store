@@ -5,7 +5,7 @@ storage:
 category: media
 name: Pinchflat-NGX
 tagline: YouTube media manager that downloads channels and playlists automatically
-version: "2026.12.0"
+version: "2026.12.1"
 port: 8946
 description: >-
   Pinchflat-NGX is an enhanced fork of Pinchflat, a self-hosted YouTube media
@@ -66,16 +66,16 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 2026.12.0.
+  Update to 2026.12.1.
 
 
   Highlights:
-    - It's been another busy few weeks working on Pinchflat-ngx, and I’m glad to get this update out before Christmas. If you’ve got some time over the holidays,…
-    - As always, thanks for taking the time to open issues, share ideas, and test the dev builds. Your reports help me see where things get awkward in real…
-    - Moving a folder used to leave Pinchflat-ngx pointing at files that weren’t there anymore. Relink Moved Files lets you point it at the copies you already…
-    - Thanks to @Asinin3 for building the description filters and improving the source pages, and for going back through indexing, playlists, and channel renames…
+    - Pinchflat-ngx 2026.12.1 is a security hotfix. Upgrade to this release if you run 2026.12.0 or earlier.
+    - The hotfix keeps media URLs separate from downloader options and validates the shared cookies file when you upload or paste it. If an import fails,…
+    - Thanks to @tsuyu5560 for reporting this privately. See the installation guide and the shared cookie guide.
+    - Use the versioned tags below or their moving aliases.
 
 
-  Full release notes: https://github.com/TheBadFella/Pinchflat-NGX/releases/tag/2026.12.0
+  Full release notes: https://github.com/TheBadFella/Pinchflat-NGX/releases/tag/2026.12.1
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

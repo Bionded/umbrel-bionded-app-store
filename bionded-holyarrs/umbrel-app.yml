@@ -5,7 +5,7 @@ storage:
 category: media
 name: HolyArrs
 tagline: One app for your shows, movies and music instead of six *arr apps
-version: "1.4.2"
+version: "1.4.12"
 port: 6262
 description: >-
   HolyArrs does the job of Sonarr, Radarr, Lidarr, Prowlarr, Bazarr and Seerr in
@@ -105,18 +105,18 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 1.4.2.
+  Update to 1.4.12.
 
 
   Highlights:
-    - TorrentDay is built in, and signs in with your browser cookie. [@lightningdocfd]
-    - Playback counts per Library for Plex, Jellyfin and Emby. [@spupuz]
-    - Plugins can use your graphics card, once you approve it. [@roormonger]
-    - Shows list their episodes and how many are in the Library. [@thommonz]
-    - Personal view: request status on Home, watch history in picks. [@NotCavnfox]
-    - Plugins can work on a download before it is imported. [@roormonger]
+    - Built-in downloaders can be picked when you add a Downloader.
+    - Home keeps your Library counts between changes, so Home opens faster. Thanks jcharette.
+    - Explore loads artwork and backdrops only for titles that are ready. Thanks jcharette.
+    - A Source's seed goal now reaches qBittorrent, Transmission and Deluge. Thanks jcharette.
+    - An upgrade checks the edition of the copy you already have before it downloads. Thanks jcharette.
+    - Downloads wait for free space to unpack, and say so while they wait. Thanks grtn91.
 
 
-  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.4.2
+  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.4.12
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

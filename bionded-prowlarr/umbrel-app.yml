@@ -5,7 +5,7 @@ storage:
 category: media
 name: Prowlarr
 tagline: Indexer manager for Lidarr, Sonarr, Radarr and friends
-version: "3.1.0.5799"
+version: "3.2.1.5871"
 port: 9697
 description: >-
   Prowlarr is an indexer manager and proxy for the *arr apps. Add your torrent
@@ -59,18 +59,18 @@ defaultPassword: ""
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 3.1.0.5799.
+  Update to 3.2.1.5871.
 
 
   Highlights:
     - *To receive further updates for a non-docker installation, please change the branch to master. (Settings -> General (Show Advanced Settings) -> Updates ->…
     - If you are using docker you will need to update the container image.  *Do not attempt to update Prowlarr within an existing docker container.*
     - Multiple Translations updated by Weblate
-    - Update AngleSharp, coverlet.collector, Dapper and Npgsql
-    - Fixed: (MyAnonamouse) Parsing results with numeric titles
-    - Handle history events async
+    - Fixed: (SecretCinema) Migrated to YAML for Torznab API
+    - Add lossless category for SpeedApp
+    - Fixed: (NzbIndex) Declare the Other category its releases carry
 
 
-  Full release notes: https://github.com/Prowlarr/Prowlarr/releases/tag/v3.1.0.5799
+  Full release notes: https://github.com/Prowlarr/Prowlarr/releases/tag/v3.2.1.5871
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

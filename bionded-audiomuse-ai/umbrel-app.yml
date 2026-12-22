@@ -5,7 +5,7 @@ storage:
 category: media
 name: AudioMuse-AI
 tagline: Sonic analysis and smart playlists for your Navidrome library
-version: "3.8.2"
+version: "3.8.3"
 port: 8044
 description: >-
   AudioMuse-AI listens to your music. It analyses every track's sound (tempo,
@@ -88,15 +88,18 @@ path: ""
 defaultUsername: ""
 deterministicPassword: true
 releaseNotes: >-
-  Update to 3.8.2.
+  Update to 3.8.3.
 
 
   Highlights:
-    - Release Date: December 12th, 2026
-    - AudioMuse-AI v3.8.2 is a maintenance update to improve the use and release of RAM of smart fade functionality when it is in idle. It also improve the…
-    - Smart fade transitions in an on-demand helper process
+    - Release Date: December 17th, 2026
+    - AudioMuse-AI v3.8.3 is a maintenance update that brings bugfixing and updates. On Lyrion, the selection of specific music folders got fixed. Scheduled tasks…
+    - Finally the access to the disk get improved to reducec read/write in idle.
+    - Better idle disk write/reading -
+    - Cleaning scheduled task + runtime limit +
+    - Lyrion: match MUSIC_LIBRARIES folder names with spaces
 
 
-  Full release notes: https://github.com/NeptuneHub/AudioMuse-AI/releases/tag/v3.8.2
+  Full release notes: https://github.com/NeptuneHub/AudioMuse-AI/releases/tag/v3.8.3
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

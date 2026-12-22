@@ -5,7 +5,7 @@ storage:
 category: media
 name: Aurral
 tagline: Music discovery and requests that feed Lidarr and slskd
-version: "3.3.0"
+version: "3.5.1"
 port: 3041
 description: >-
   Aurral is a self-hosted music discovery app. It recommends artists and albums
@@ -76,16 +76,17 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 3.3.0.
+  Update to 3.5.1.
 
 
   Highlights:
-    - 3.3.0 is a big release. It introduces Aurral Desktop for macOS, Windows, and Linux, lets mutual aurral.org friends share and browse each other's Libraries,…
-    - Aurral Desktop is now available for Apple silicon Macs, Windows, and Linux as AppImage and .deb builds. You can run a self-contained Aurral server right on…
-    - Mutual aurral.org friends can now share and browse each other's Libraries as read-only sources. Open Settings > Library to send an invite or accept one from…
-    - You can now onboard or sign in to your server with an aurral.org account using Google, GitHub, Discord, or email magic links. Every account stays local…
+    - v3.5.1 · 2 changes from 1 contributor
+    - Apple RSS content. You can now stream Apple RSS songs and editorial channels in Trending.
+    - Menu dismissal. You can now reliably dismiss topbar menus and popovers with a single click.
+    - fix(eden): serve Apple RSS songs and editorial channels for Trending
+    - fix(desktop): let clicks dismiss topbar menus and popovers
 
 
-  Full release notes: https://github.com/lklynet/aurral/releases/tag/v3.3.0
+  Full release notes: https://github.com/lklynet/aurral/releases/tag/v3.5.1
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/rest/*"
 
   server:
-    image: ghcr.io/lklynet/aurral:3.3.0@sha256:8804166fbf0131594d357c0474794d2428100dc9e5055d026bbc7c90e2343c32
+    image: ghcr.io/lklynet/aurral:3.5.1@sha256:6b71b8aac5d32db177a46748048823d5985be162dece9206bd6596b1951b531a
     environment:
       - PUID=1000
       - PGID=1000
