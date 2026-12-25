@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/apis/listenbrainz/*,/apis/mlj_1/newscrobble*"
 
   server:
-    image: krateng/maloja:3.2.12@sha256:ee3898b0b4e820a3153a27e08fa8e4a6d697b6d1b54b28339c57912942e59a40
+    image: krateng/maloja:3.2.13@sha256:98a1f0cb0aa21dea8eef92302cace537b88e6e07118db84afd5c51ec5abf7442
     # On first start, seed an API key named "multi-scrobbler" equal to the app password,
     # so Multi-Scrobbler can be connected without visiting the admin panel.
     entrypoint:

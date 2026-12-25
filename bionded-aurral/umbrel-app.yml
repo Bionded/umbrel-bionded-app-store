@@ -5,7 +5,7 @@ storage:
 category: media
 name: Aurral
 tagline: Music discovery and requests that feed Lidarr and slskd
-version: "3.5.1"
+version: "3.5.2"
 port: 3041
 description: >-
   Aurral is a self-hosted music discovery app. It recommends artists and albums
@@ -76,17 +76,18 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 3.5.1.
+  Update to 3.5.2.
 
 
   Highlights:
-    - v3.5.1 · 2 changes from 1 contributor
-    - Apple RSS content. You can now stream Apple RSS songs and editorial channels in Trending.
-    - Menu dismissal. You can now reliably dismiss topbar menus and popovers with a single click.
-    - fix(eden): serve Apple RSS songs and editorial channels for Trending
-    - fix(desktop): let clicks dismiss topbar menus and popovers
+    - v3.5.2 · 4 changes from 2 contributors
+    - Trending charts. View exact song lengths directly within the Trending charts.
+    - Preview playback. Listen to full song previews accurately on Safari and iOS devices.
+    - fix(player): report the real length of full previews in Safari and iOS
+    - fix(previews): parse iTunes results sent as text/javascript
+    - fix(discovery): add song lengths to Trending charts
 
 
-  Full release notes: https://github.com/lklynet/aurral/releases/tag/v3.5.1
+  Full release notes: https://github.com/lklynet/aurral/releases/tag/v3.5.2
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

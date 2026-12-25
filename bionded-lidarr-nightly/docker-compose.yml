@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/*"
 
   server:
-    image: linuxserver/lidarr:nightly-4.0.0.5294-ls234@sha256:b3ba6db370fe5cfc5c96767368084894e4dea1cf092b67bd57d44a9661fa9518
+    image: linuxserver/lidarr:nightly-4.0.0.5326-ls236@sha256:2cd98109c02150876f4e422da897b47d119bcc4eb1969b433beebcacd52db1db
     environment:
       - PUID=1000
       - PGID=1000

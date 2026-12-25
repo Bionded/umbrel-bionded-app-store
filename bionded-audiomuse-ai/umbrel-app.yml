@@ -5,7 +5,7 @@ storage:
 category: media
 name: AudioMuse-AI
 tagline: Sonic analysis and smart playlists for your Navidrome library
-version: "3.8.3"
+version: "3.8.4"
 port: 8044
 description: >-
   AudioMuse-AI listens to your music. It analyses every track's sound (tempo,
@@ -88,18 +88,18 @@ path: ""
 defaultUsername: ""
 deterministicPassword: true
 releaseNotes: >-
-  Update to 3.8.3.
+  Update to 3.8.4.
 
 
   Highlights:
-    - Release Date: December 17th, 2026
-    - AudioMuse-AI v3.8.3 is a maintenance update that brings bugfixing and updates. On Lyrion, the selection of specific music folders got fixed. Scheduled tasks…
-    - Finally the access to the disk get improved to reducec read/write in idle.
-    - Better idle disk write/reading -
-    - Cleaning scheduled task + runtime limit +
-    - Lyrion: match MUSIC_LIBRARIES folder names with spaces
+    - Release Date: December 22th, 2026
+    - AudioMuse-AI v3.8.4 introduces OpenID Connect (OIDC) Single Sign-On (SSO), desgined for Authentik, making it easier to integrate AudioMuse-AI into your…
+    - We've also given the Music Map a major upgrade, making it faster and more lightweight, even with larger music libraries, while providing richer insights…
+    - Most functionalities now support the Instrumental Filter, allowing you to create mixed playlists (as usual), instrumental-only playlists, or playlists that…
+    - As always, this release includes several additional fixes and improvements to make AudioMuse-AI more reliable.
+    - > [!IMPORTANT]
 
 
-  Full release notes: https://github.com/NeptuneHub/AudioMuse-AI/releases/tag/v3.8.3
+  Full release notes: https://github.com/NeptuneHub/AudioMuse-AI/releases/tag/v3.8.4
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store
