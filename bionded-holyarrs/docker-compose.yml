@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/*,/sonarr/*,/radarr/*"
 
   server:
-    image: holyarrs/holyarrs:1.4.14@sha256:1545b45146f1b3cef5e0ded064c1616d734221f0a147e47a21500448af6e382b
+    image: holyarrs/holyarrs:1.4.15@sha256:d0b69f2b3e4e901befb5c82790226a7577a009a188f7cf0f6c25921f0313e20d
     user: "1000:1000"
     environment:
       - TZ=Etc/UTC

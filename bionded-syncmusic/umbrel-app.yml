@@ -5,7 +5,7 @@ storage:
 category: media
 name: SyncMusic (Experimental)
 tagline: "EXPERIMENTAL: sync your library to iPods, Rockbox players and USB drives"
-version: "0.2.6"
+version: "0.2.7"
 port: 8766
 description: >-
   ⚠️ EXPERIMENTAL. This app has full access to the hardware of your Umbrel: it
@@ -75,16 +75,16 @@ gallery:
   - https://raw.githubusercontent.com/Bionded/umbrel-bionded-app-store/master/bionded-syncmusic/gallery-4.jpg
 path: ""
 releaseNotes: >-
-  Update to 0.2.6.
+  Update to 0.2.7.
 
 
   Highlights:
     - Checksums: SHA256SUMS — verify a download with sha256sum -c --ignore-missing SHA256SUMS in the folder you downloaded to.
     - Compás app (alpha, very unstable; syncing over USB is the reliable way): after unzipping, the card has .apps/syncmusic/; open *Apps* → SyncMusic and approve…
-    - Audiobookshelf playlists can be used in a rule to choose which books and episodes to sync. Don't put these playlists on the device keeps the playlist file…
-    - Device Settings → Basic has Bring back listening data from this player: one switch for everything that goes back to your libraries, with separate switches…
+    - HiBy R1 (SonixOS): the device page, and the plan before the first sync, strongly recommend turning off Detect changes on the player (*Settings → Library*):…
+    - Navidrome 0.65 and 0.66 are supported: SyncMusic is now tested with Navidrome 0.64.2 to 0.66.0. Upgrading Navidrome to 0.66 copies nothing to your players…
 
 
-  Full release notes: https://github.com/Bionded/SyncMusic/releases/tag/v0.2.6
+  Full release notes: https://github.com/Bionded/SyncMusic/releases/tag/v0.2.7
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

@@ -5,7 +5,7 @@ storage:
 category: media
 name: HolyArrs
 tagline: One app for your shows, movies and music instead of six *arr apps
-version: "1.4.14"
+version: "1.4.15"
 port: 6262
 description: >-
   HolyArrs does the job of Sonarr, Radarr, Lidarr, Prowlarr, Bazarr and Seerr in
@@ -105,18 +105,17 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 1.4.14.
+  Update to 1.4.15.
 
 
   Highlights:
-    - Change match: pick another movie, show or artist for a title. Your files, settings and history stay. Thanks oteissonniere.,
-    - Media servers can have several path pairs, for libraries on more than one folder. Thanks grtn91.,,
-    - Check files against disk also lists files marked missing earlier, with a button to look for them again. Thanks maaximal.,
-    - The Match window in Downloads has a search box when more than 50 files wait. Thanks jcharette and sittingmongoose.,,
-    - Plugins can use the graphics card in rootless Docker. Thanks roormonger.,
-    - A rescan skips unchanged files much faster. Thanks jcharette.,
+    - Five new languages: Belarusian, Irish, Luxembourgish, Maltese and Norwegian Nynorsk, 80 in all. No native speaker has read them yet, so corrections are…
+    - HolyArrs opens in the first installed language your browser asks for, not in English.,
+    - Moving a title also moves its copies in Recently deleted, so the new drive needs room for them too.,, [@zeezey]
+    - When the files of several titles are gone at once, rescanning one of them no longer marks it missing, because its drive may be away. Mark as missing in…
+    - A move to another Library folder that fails puts the files back, and one that was cut off goes on after the start.,, [@zeezey]
 
 
-  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.4.14
+  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.4.15
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store
