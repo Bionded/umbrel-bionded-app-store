@@ -5,7 +5,7 @@ storage:
 category: media
 name: AudioMuse-AI
 tagline: Sonic analysis and smart playlists for your Navidrome library
-version: "3.8.4"
+version: "3.9.0"
 port: 8044
 description: >-
   AudioMuse-AI listens to your music. It analyses every track's sound (tempo,
@@ -88,18 +88,17 @@ path: ""
 defaultUsername: ""
 deterministicPassword: true
 releaseNotes: >-
-  Update to 3.8.4.
+  Update to 3.9.0.
 
 
   Highlights:
-    - Release Date: December 22th, 2026
-    - AudioMuse-AI v3.8.4 introduces OpenID Connect (OIDC) Single Sign-On (SSO), desgined for Authentik, making it easier to integrate AudioMuse-AI into your…
-    - We've also given the Music Map a major upgrade, making it faster and more lightweight, even with larger music libraries, while providing richer insights…
-    - Most functionalities now support the Instrumental Filter, allowing you to create mixed playlists (as usual), instrumental-only playlists, or playlists that…
-    - As always, this release includes several additional fixes and improvements to make AudioMuse-AI more reliable.
-    - > [!IMPORTANT]
+    - Release Date: December 28th, 2026
+    - AudioMuse-AI v3.9.0 makes Lyrics analysis 2.5x to 3.5x faster, thanks to a new model trained specifically for AudioMuse-AI that understands a song just by…
+    - Until now, songs without available lyrics were transcribed word by word with Whisper, by far the slowest part of the analysis. Now Whisper only listens, and…
+    - Why are we doing this? Because self-hosting comes first. We want AudioMuse-AI to keep working on your own hardware for years to come, without depending on…
+    - Song Alchemy also gets a big upgrade, with Anchors and Radios that evolve with your music:
 
 
-  Full release notes: https://github.com/NeptuneHub/AudioMuse-AI/releases/tag/v3.8.4
+  Full release notes: https://github.com/NeptuneHub/AudioMuse-AI/releases/tag/v3.9.0
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store

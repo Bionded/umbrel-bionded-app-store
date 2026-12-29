@@ -5,7 +5,7 @@ storage:
 category: media
 name: HolyArrs
 tagline: One app for your shows, movies and music instead of six *arr apps
-version: "1.4.15"
+version: "1.4.22"
 port: 6262
 description: >-
   HolyArrs does the job of Sonarr, Radarr, Lidarr, Prowlarr, Bazarr and Seerr in
@@ -105,17 +105,16 @@ folderAccess:
 permissions:
   - STORAGE_DOWNLOADS
 releaseNotes: >-
-  Update to 1.4.15.
+  Update to 1.4.22.
 
 
   Highlights:
-    - Five new languages: Belarusian, Irish, Luxembourgish, Maltese and Norwegian Nynorsk, 80 in all. No native speaker has read them yet, so corrections are…
-    - HolyArrs opens in the first installed language your browser asks for, not in English.,
-    - Moving a title also moves its copies in Recently deleted, so the new drive needs room for them too.,, [@zeezey]
-    - When the files of several titles are gone at once, rescanning one of them no longer marks it missing, because its drive may be away. Mark as missing in…
-    - A move to another Library folder that fails puts the files back, and one that was cut off goes on after the start.,, [@zeezey]
+    - Everyone can make, see and revoke their own API keys in My account. A key never does more than its person may, and the owner can revoke them all. [@maaximal]
+    - Quality Rules can score indexer flags like freeleech and internal, and TRaSH Guides sync takes formats that test language, release type, year or edition.…
+    - On a phone, the Library's top row has Movies, TV shows and Music buttons. The view choices and Columns moved into the ⋯ menu. [PCSD]
+    - After "Sync again", TRaSH language formats count. A French film with an unlabelled English dub can score very low and be replaced if upgrades are allowed.
 
 
-  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.4.15
+  Full release notes: https://github.com/HolyArrs/HolyArrs/releases/tag/1.4.22
 submitter: Bionded
 submission: https://github.com/Bionded/umbrel-bionded-app-store
